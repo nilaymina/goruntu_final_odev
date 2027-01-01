@@ -1,0 +1,1 @@
+# goruntu_final_odev
